@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Lovers</title>
+
+<link rel="stylesheet" href="project.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="header">
+    <nav class="navbar">
+        <h1 class="logo">Travel Lovers</h1>
+
+        <ul class="nav-links">
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#itinerary">Planner</a></li>
+            <li><a href="#budget">Budget</a></li>
+        </ul>
+
+        <input type="text" id="search" placeholder="Search...">
+        <button onclick="toggleDarkMode()">🌙</button>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h2>Explore The World</h2>
+        <p>Plan smarter. Travel better.</p>
+    </div>
+</header>
+
+<!-- DESTINATIONS -->
+<section id="destinations" class="section">
+    <h2>Popular Destinations</h2>
+
+    <div class="cards">
+
+        <div class="card" data-city="paris">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34">
+            <h3>Paris</h3>
+            <button class="fav">⭐</button>
+        </div>
+
+        <div class="card" data-city="tokyo">
+            <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf">
+            <h3>Tokyo</h3>
+            <button class="fav">⭐</button>
+        </div>
+
+        <div class="card" data-city="newyork">
+            <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59">
+            <h3>New York</h3>
+            <button class="fav">⭐</button>
+        </div>
+        <div class="card" data-city="thailand">
+            <img src="https://images.unsplash.com/photo-1528181304800-259b08848526">
+            <h3>Thailand</h3>
+            <button class="fav">⭐</button>
+        </div>
+        <div class="card" data-city="italy">
+            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963">
+            <h3>Italy</h3>
+            <button class="fav">⭐</button>
+
+    </div>
+</section>
+
+<!-- PLANNER -->
+<section id="itinerary" class="section light">
+    <h2>Trip Planner</h2>
+
+    <input type="text" id="taskInput" placeholder="Add activity">
+    <button onclick="addTask()">Add</button>
+
+    <ul id="taskList"></ul>
+
+    <button onclick="saveItinerary()">Save Trip</button>
+
+    <div class="progress">
+        <div id="progressBar"></div>
+    </div>
+</section>
+
+<!-- BUDGET -->
+<section id="budget" class="section">
+    <h2>Budget Calculator</h2>
+
+    <select id="destinationSelect">
+        <option value="">Select Destination</option>
+        <option value="paris">Paris</option>
+        <option value="tokyo">Tokyo</option>
+        <option value="newyork">New York</option>
+        <option value="thailand">Thailand</option>
+        <option value="italy">Italy</option>
+    </select>
+
+    <input type="number" id="flights" placeholder="Flights">
+    <input type="number" id="hotel" placeholder="Hotel">
+    <input type="number" id="food" placeholder="Food">
+    <input type="number" id="activities" placeholder="Activities">
+
+    <button onclick="calculateBudget()">Calculate</button>
+    <h3 id="totalBudget"></h3>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <h3>Travel Lovers</h3>
+    <p>Your smart travel companion ✈️</p>
+
+    <div class="footer-links">
+        <a href="#destinations">Destinations</a>
+        <a href="#itinerary">Planner</a>
+        <a href="#budget">Budget</a>
+    </div>
+
+    <p>© 2026 Travel Lovers | Project</p>
+</footer>
+
+<!-- TOAST -->
+<div id="toast"></div>
+
+<script src="project.js"></script>
+</body>
+</html>
